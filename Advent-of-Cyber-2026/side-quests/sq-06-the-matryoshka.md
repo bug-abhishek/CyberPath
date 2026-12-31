@@ -4,6 +4,10 @@
 
 **Completed** · Advent of Cyber 2026 · [Cypher Creek](https://tryhackme.com/adventofcyber26/sidequest)
 
+## Separate confidence from progress
+
+Passing the halfway point is easy to measure. Retention is harder. A week after a practice session I would rate whether I can explain the underlying idea, recognize it in a new setting and apply it without help. Those checks answer different questions.
+
 ## Summit progress
 
 | Milestone | Record |
@@ -14,3 +18,5 @@
 | Next camp | Peak 404 - Summit Not Found |
 
 I’ve kept the challenge details private under the [event rules](https://help.tryhackme.com/en/articles/18629256-advent-of-cyber-2026-terms-and-conditions).
+
+[Read the final reflection](../reflection.md) · [Explore the independent lab](../practice/README.md)

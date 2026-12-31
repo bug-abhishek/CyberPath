@@ -1,0 +1,8 @@
+time,host,user,source,event
+2026-12-15T09:02:00+00:00,portal,clerk,kiosk-a,accepted
+2026-12-15T14:30:00+05:30,portal,clerk,kiosk-a,denied
+2026-12-15T08:55:00+00:00,portal,clerk,kiosk-a,denied
+2026-12-15T09:00:15+00:00,portal,clerk,kiosk-b,denied
+2026-12-15T09:00:35+00:00,portal,clerk,kiosk-a,denied
+2026-12-15T09:03:00+00:00,billing,clerk,kiosk-a,export
+2026-12-15T09:04:00+00:00,portal,clerk,kiosk-a,denied

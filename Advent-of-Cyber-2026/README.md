@@ -1,12 +1,25 @@
 # Advent of Cyber 2026
 
-[bug-abhishek](https://github.com/bug-abhishek) · B.Sc. Cyber Security · TryHackMe
+[![Main event 24 of 24](https://img.shields.io/badge/Wareville-24%2F24-176B58)](#wareville) [![Side quests 10 of 10](https://img.shields.io/badge/Cypher_Creek-10%2F10-3556A7)](#cypher-creek) [![Python 3.10 or newer](https://img.shields.io/badge/Python-3.10%2B-52525B)](practice/README.md)
 
-**34 rooms completed** · [24 daily rooms](#wareville) · [10 side quests](#cypher-creek)
+**[Abhishek](https://github.com/bug-abhishek) · B.Sc. Cyber Security · TryHackMe**
 
-I worked through the practical labs with guidance videos alongside me. My favourite part was figuring out why a result made sense. These pages collect study notes and examples I can revisit when practising for team CTFs.
+I completed all 24 daily rooms and 10 side quests. I used guidance videos alongside the hands-on labs. This journal shows how I would explain the evidence behind a decision, from a sign-in alert to an invoice permission check.
 
-Completion is self-reported. Each daily page pairs a concept with a practical example. The side quest pages record the public milestones only. Flags, answers, hints and private lab details stay out of this repository.
+## Start with a finding
+
+**Five failed sign-ins appear in the practice file. Only two belong in the alert.** One happened too early, one came from another kiosk and one happened after the success. [Inspect the seven rows](practice/events.csv) or [run the analysis](practice/README.md).
+
+| If you have… | Read | What you can check |
+| --- | --- | --- |
+| 1 minute | [Final reflection](reflection.md) | Three decisions I want to carry into future CTFs |
+| 3 minutes | [My disk and memory practicals](forensics.md) | What I observed in Autopsy and Volatility 3, with limits |
+| 5 minutes | [Offline Python lab](practice/README.md) | Timeline, invoice ownership and stock reservations with eight tests |
+| A specific topic in mind | [Daily journal](#wareville) · [Side quests](#cypher-creek) | Individual notes for each of the 34 rooms |
+
+## How to read this portfolio
+
+Completion is self-reported. The daily cases and code are independent teaching examples prepared with AI assistance. The coursework page describes my earlier practicals. Side quest reflections cover study habits without disclosing challenge details. No flags, room answers, credentials or raw evidence are included.
 
 ## Wareville
 
