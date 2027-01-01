@@ -6,6 +6,15 @@
 
 I completed all 24 daily rooms and 10 side quests. I used guidance videos alongside the hands-on labs. This journal shows how I would explain the evidence behind a decision, from a sign-in alert to an invoice permission check.
 
+## Certificates of completion
+
+TryHackMe issued both certificates to Abhishek on **1 January 2027**. Select a preview to open the original PDF.
+
+| Advent of Cyber 2026 | Advent of Cyber 2026 · SideQuest |
+| :---: | :---: |
+| [![Main event certificate for Abhishek](certificates/advent-of-cyber.jpg)](certificates/advent-of-cyber.pdf) | [![SideQuest certificate for Abhishek](certificates/sidequest.jpg)](certificates/sidequest.pdf) |
+| [View PDF](certificates/advent-of-cyber.pdf) · [24 daily room notes](#wareville) | [View PDF](certificates/sidequest.pdf) · [10 side quest reflections](#cypher-creek) |
+
 ## Start with a finding
 
 **Five failed sign-ins appear in the practice file. Only two belong in the alert.** One happened too early, one came from another kiosk and one happened after the success. [Inspect the seven rows](practice/events.csv) or [run the analysis](practice/README.md).
@@ -19,7 +28,7 @@ I completed all 24 daily rooms and 10 side quests. I used guidance videos alongs
 
 ## How to read this portfolio
 
-Completion is self-reported. The daily cases and code are independent teaching examples prepared with AI assistance. The coursework page describes my earlier practicals. Side quest reflections cover study habits without disclosing challenge details. No flags, room answers, credentials or raw evidence are included.
+The daily cases and code are independent teaching examples prepared with AI assistance. The coursework page describes my earlier practicals. Side quest reflections cover study habits without disclosing challenge details. No flags, room answers, credentials or raw evidence are included.
 
 ## Wareville
 
